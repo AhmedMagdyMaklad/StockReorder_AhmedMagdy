@@ -1,0 +1,301 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Platform</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>UiPath.NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="633.6,683.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Default="[&quot;Data\Output\ReorderList.xlsx&quot;]" Name="outputFilePath" />
+      <Variable x:TypeArguments="x:String" Default="[&quot;Data\Stock.xlsx&quot;]" Name="inputFilePath" />
+      <Variable x:TypeArguments="x:String" Default="[String.Empty]" Name="orderStatus" />
+      <Variable x:TypeArguments="x:Decimal" Default="[0D]" Name="orderCost" />
+      <Variable x:TypeArguments="x:Int32" Default="[0]" Name="orderQty" />
+      <Variable x:TypeArguments="x:String" Default="[String.Empty]" Name="errorMessage" />
+      <Variable x:TypeArguments="x:Boolean" Default="[False]" Name="isInitialized" />
+      <Variable x:TypeArguments="x:Int32" Default="[0]" Name="transactionIndex" />
+      <Variable x:TypeArguments="sd:DataRow" Name="currentRow" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dtOutput" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dtLowStock" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dtStock" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <StateMachine InitialState="{x:Reference __ReferenceID3}" DisplayName="Stock Reorder State Machine" sap:VirtualizedContainerService.HintSize="633.6,660" sap2010:WorkflowViewState.IdRef="StateMachine_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <av:Point x:Key="ShapeLocation">125,35</av:Point>
+          <x:Double x:Key="StateContainerWidth">485.4</x:Double>
+          <x:Double x:Key="StateContainerHeight">524.6</x:Double>
+          <av:PointCollection x:Key="ConnectorLocation">149.8,84.6 149.8,114.6 159.4,114.6 159.4,140</av:PointCollection>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <State x:Name="__ReferenceID3" DisplayName=" Initialization" sap:VirtualizedContainerService.HintSize="729.6,974.4" sap2010:WorkflowViewState.IdRef="State_1">
+        <State.Entry>
+          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="684.8,584" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+            <TryCatch.Try>
+              <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="683.2,360.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="Initialize Process" sap:VirtualizedContainerService.HintSize="649.6,300.8" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:ReadRange AddHeaders="True" DataTable="[dtStock]" DisplayName="Read Stock Data" sap:VirtualizedContainerService.HintSize="616,217.6" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="Stock" WorkbookPathResource="[UiPath.Platform.ResourceHandling.LocalResource.FromPath(inputFilePath)]">
+                    <ui:ReadRange.Range>
+                      <InArgument x:TypeArguments="x:String">
+                        <Literal x:TypeArguments="x:String" Value="" />
+                      </InArgument>
+                    </ui:ReadRange.Range>
+                  </ui:ReadRange>
+<ui:LogMessage Level="Info" Message="[&quot;Total products read: &quot; &amp; dtStock.Rows.Count.ToString]" />
+<Assign DisplayName="Set dtLowStock"><Assign.To><OutArgument x:TypeArguments="sd:DataTable">[dtLowStock]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="sd:DataTable">[If(dtStock.AsEnumerable().Where(Function(r) Convert.ToInt32(r(&quot;Qty&quot;)) &lt;= Convert.ToInt32(r(&quot;ReorderLevel&quot;))).Any(), dtStock.AsEnumerable().Where(Function(r) Convert.ToInt32(r(&quot;Qty&quot;)) &lt;= Convert.ToInt32(r(&quot;ReorderLevel&quot;))).CopyToDataTable(), dtStock.Clone())]</InArgument></Assign.Value></Assign>
+<ui:LogMessage Level="Info" Message="[&quot;Low stock products found: &quot; &amp; dtLowStock.Rows.Count.ToString]" />
+<Assign DisplayName="Set dtOutput"><Assign.To><OutArgument x:TypeArguments="sd:DataTable">[dtOutput]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="sd:DataTable">[dtStock.Clone()]</InArgument></Assign.Value></Assign>
+<ui:AddDataColumn x:TypeArguments="x:Int32" ColumnName="Order Qty" DataTable="[dtOutput]" />
+<ui:AddDataColumn x:TypeArguments="x:Decimal" ColumnName="Cost" DataTable="[dtOutput]" />
+<ui:AddDataColumn x:TypeArguments="x:String" ColumnName="Status" DataTable="[dtOutput]" />
+<Assign DisplayName="Set isInitialized"><Assign.To><OutArgument x:TypeArguments="x:Boolean">[isInitialized]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:Boolean">[True]</InArgument></Assign.Value></Assign>
+
+                </Sequence>
+              </Sequence>
+            </TryCatch.Try>
+            <TryCatch.Catches>
+              <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                <ActivityAction x:TypeArguments="s:Exception">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="683.2,89.6" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  <Assign DisplayName="Set errorMessage"><Assign.To><OutArgument x:TypeArguments="x:String">[errorMessage]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:String">[&quot;Initialization failed: &quot; &amp; exception.Message]</InArgument></Assign.Value></Assign>
+</Sequence>
+                </ActivityAction>
+              </Catch>
+            </TryCatch.Catches>
+            <TryCatch.Finally>
+              <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="683.2,24.8" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </Sequence>
+            </TryCatch.Finally>
+          </TryCatch>
+        </State.Entry>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">75,140</av:Point>
+            <av:Size x:Key="ShapeSize">168.8,60</av:Size>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <State.Transitions>
+          <Transition DisplayName="Ready" Condition="[isInitialized]" sap2010:WorkflowViewState.IdRef="Transition_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:PointCollection x:Key="ConnectorLocation">159.4,200 159.4,230 321.40000000000003,230 321.40000000000003,244.6</av:PointCollection>
+                <x:Int32 x:Key="SrcConnectionPointIndex">39</x:Int32>
+                <x:Int32 x:Key="DestConnectionPointIndex">38</x:Int32>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Transition.To>
+              <State x:Name="__ReferenceID0" DisplayName=" Get Transaction Data" sap:VirtualizedContainerService.HintSize="173.6,60" sap2010:WorkflowViewState.IdRef="State_2">
+<State.Entry><Sequence DisplayName="Entry"><Assign DisplayName="Set currentRow"><Assign.To><OutArgument x:TypeArguments="sd:DataRow">[currentRow]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="sd:DataRow">[If(transactionIndex &lt; dtLowStock.Rows.Count, dtLowStock.Rows(transactionIndex), Nothing)]</InArgument></Assign.Value></Assign>
+</Sequence></State.Entry>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">234.60000000000002,244.6</av:Point>
+                    <av:Size x:Key="ShapeSize">173.6,60</av:Size>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <State.Transitions>
+                  <Transition DisplayName="Next product" Condition="[currentRow IsNot Nothing]" sap2010:WorkflowViewState.IdRef="Transition_5">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:PointCollection x:Key="ConnectorLocation">408.20000000000005,274.6 439.72,274.6 439.72,200</av:PointCollection>
+                        <x:Int32 x:Key="SrcConnectionPointIndex">36</x:Int32>
+                        <x:Int32 x:Key="DestConnectionPointIndex">55</x:Int32>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Transition.To>
+                      <State x:Name="__ReferenceID2" DisplayName=" Process Transaction" sap:VirtualizedContainerService.HintSize="149.6,60" sap2010:WorkflowViewState.IdRef="State_3">
+<State.Entry><Sequence DisplayName="Entry"><ui:InvokeWorkflowFile WorkflowFileName="CalculateReorder.xaml" DisplayName="Calculate order and approval"><ui:InvokeWorkflowFile.Arguments><InArgument x:TypeArguments="x:Int32" x:Key="in_Qty">[Convert.ToInt32(currentRow(&quot;Qty&quot;))]</InArgument><InArgument x:TypeArguments="x:Int32" x:Key="in_ReorderLevel">[Convert.ToInt32(currentRow(&quot;ReorderLevel&quot;))]</InArgument><InArgument x:TypeArguments="x:Decimal" x:Key="in_UnitCost">[Convert.ToDecimal(currentRow(&quot;UnitCost&quot;))]</InArgument><OutArgument x:TypeArguments="x:Int32" x:Key="out_OrderQty">[orderQty]</OutArgument><OutArgument x:TypeArguments="x:Decimal" x:Key="out_Cost">[orderCost]</OutArgument><OutArgument x:TypeArguments="x:String" x:Key="out_Status">[orderStatus]</OutArgument></ui:InvokeWorkflowFile.Arguments></ui:InvokeWorkflowFile><ui:AddDataRow DataTable="[dtOutput]" ArrayRow="[currentRow.ItemArray.Concat(New Object() {orderQty, orderCost, orderStatus}).ToArray()]" /><Assign DisplayName="Set transactionIndex"><Assign.To><OutArgument x:TypeArguments="x:Int32">[transactionIndex]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:Int32">[transactionIndex + 1]</InArgument></Assign.Value></Assign>
+</Sequence></State.Entry>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <av:Point x:Key="ShapeLocation">335,140</av:Point>
+                            <av:Size x:Key="ShapeSize">150.4,60</av:Size>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <State.Transitions>
+                          <Transition DisplayName="Processed" Condition="[transactionIndex &gt; 0]" sap2010:WorkflowViewState.IdRef="Transition_4">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <av:PointCollection x:Key="ConnectorLocation">409.8,200 409.8,230 356.12,230 356.12,244.6</av:PointCollection>
+                                <x:Int32 x:Key="SrcConnectionPointIndex">39</x:Int32>
+                                <x:Int32 x:Key="DestConnectionPointIndex">54</x:Int32>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Transition.To>
+                              <x:Reference>__ReferenceID0</x:Reference>
+                            </Transition.To>
+                          </Transition>
+                        </State.Transitions>
+                      </State>
+                    </Transition.To>
+                  </Transition>
+                  <Transition DisplayName="Finished" Condition="[currentRow Is Nothing]" sap2010:WorkflowViewState.IdRef="Transition_6">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:PointCollection x:Key="ConnectorLocation">312.72,304.6 312.72,334.6 157.28,334.6 157.28,380</av:PointCollection>
+                        <x:Int32 x:Key="SrcConnectionPointIndex">35</x:Int32>
+                        <x:Int32 x:Key="DestConnectionPointIndex">42</x:Int32>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Transition.To>
+                      <State x:Name="__ReferenceID1" DisplayName="End Process" sap:VirtualizedContainerService.HintSize="149.6,60" sap2010:WorkflowViewState.IdRef="State_4" IsFinal="True">
+<State.Entry><Sequence DisplayName="Entry"><If Condition="[isInitialized]"><If.Then><Sequence DisplayName="Export and summarize"><ui:CreateDirectory Path="Data\Output" /><ui:WriteRange WorkbookPath="[outputFilePath]" SheetName="ReorderList" StartingCell="A1" AddHeaders="True" DataTable="[dtOutput]" /><ui:LogMessage Level="Info" Message="[&quot;Low products: &quot; &amp; dtOutput.Rows.Count.ToString &amp; &quot; | Ordered total: &quot; &amp; dtOutput.AsEnumerable().Where(Function(r) r(&quot;Status&quot;).ToString = &quot;Ordered&quot;).Sum(Function(r) Convert.ToDecimal(r(&quot;Cost&quot;))).ToString(&quot;N2&quot;, System.Globalization.CultureInfo.InvariantCulture) &amp; &quot; EGP | Need approval: &quot; &amp; dtOutput.AsEnumerable().Count(Function(r) r(&quot;Status&quot;).ToString = &quot;Needs approval&quot;).ToString]" />
+</Sequence></If.Then><If.Else><ui:LogMessage Level="Error" Message="[errorMessage]" />
+</If.Else></If></Sequence></State.Entry>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <av:Point x:Key="ShapeLocation">75,380</av:Point>
+                            <av:Size x:Key="ShapeSize">150.4,60</av:Size>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </State>
+                    </Transition.To>
+                  </Transition>
+                </State.Transitions>
+              </State>
+            </Transition.To>
+          </Transition>
+          <Transition DisplayName="Read failed" Condition="[Not isInitialized]" sap2010:WorkflowViewState.IdRef="Transition_7">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:PointCollection x:Key="ConnectorLocation">134.08,200 134.08,230 127.36000000000001,230 127.36000000000001,380</av:PointCollection>
+                <x:Int32 x:Key="SrcConnectionPointIndex">27</x:Int32>
+                <x:Int32 x:Key="DestConnectionPointIndex">26</x:Int32>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Transition.To>
+              <x:Reference>__ReferenceID1</x:Reference>
+            </Transition.To>
+          </Transition>
+        </State.Transitions>
+      </State>
+      <x:Reference>__ReferenceID0</x:Reference>
+      <x:Reference>__ReferenceID2</x:Reference>
+      <x:Reference>__ReferenceID1</x:Reference>
+    </StateMachine>
+  </Sequence>
+</Activity>

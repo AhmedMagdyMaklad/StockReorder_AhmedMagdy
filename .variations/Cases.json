@@ -1,0 +1,56 @@
+[
+  {
+    "CaseName": "At reorder level",
+    "Qty": 10,
+    "ReorderLevel": 10,
+    "UnitCost": 500,
+    "ExpectedQty": 10,
+    "ExpectedCost": 5000,
+    "ExpectedStatus": "Ordered"
+  },
+  {
+    "CaseName": "Exactly at limit",
+    "Qty": 0,
+    "ReorderLevel": 5,
+    "UnitCost": 1000,
+    "ExpectedQty": 10,
+    "ExpectedCost": 10000,
+    "ExpectedStatus": "Ordered"
+  },
+  {
+    "CaseName": "One cent above",
+    "Qty": 1,
+    "ReorderLevel": 1,
+    "UnitCost": 10000.01,
+    "ExpectedQty": 1,
+    "ExpectedCost": 10000.01,
+    "ExpectedStatus": "Needs approval"
+  },
+  {
+    "CaseName": "P-01",
+    "Qty": 8,
+    "ReorderLevel": 20,
+    "UnitCost": 250,
+    "ExpectedQty": 32,
+    "ExpectedCost": 8000,
+    "ExpectedStatus": "Ordered"
+  },
+  {
+    "CaseName": "Office chair",
+    "Qty": 2,
+    "ReorderLevel": 5,
+    "UnitCost": 4875,
+    "ExpectedQty": 8,
+    "ExpectedCost": 39000,
+    "ExpectedStatus": "Needs approval"
+  },
+  {
+    "CaseName": "Empty shelf",
+    "Qty": 0,
+    "ReorderLevel": 4,
+    "UnitCost": 6200,
+    "ExpectedQty": 8,
+    "ExpectedCost": 49600,
+    "ExpectedStatus": "Needs approval"
+  }
+]

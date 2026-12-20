@@ -1,0 +1,6 @@
+{
+  "Name": "StockReorder_AhmedMagdy",
+  "ProjectType": "Process",
+  "Description": "Automated low-stock detection and reorder processing using State Machine and LINQ.",
+  "MainFile": "Main.xaml"
+}
